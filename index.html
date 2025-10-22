@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HawkPro Builders | Expert Construction</title>
+    <!-- Carrega Tailwind CSS CDN e usa a fonte Inter -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilo para a imagem de fundo do Hero */
+        .hero-bg {
+            background-image: url('./images/background.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        /* Estilo para a animação do botão (um toque a mais!) */
+        .btn-primary {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-800 bg-white">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="text-2xl font-bold tracking-tight flex items-center">
+                <!-- Ícone simulado da HawkPro -->
+                <i data-feather="home" class="w-10 h-10"></i>
+                <span class="text-gray-900">AD</span> <span class="text-gray-600 font-medium ml-1">Builders</span>
+            </div>
+
+            <!-- Navegação e Idioma (Responsive) -->
+            <nav class="flex items-center space-x-6">
+                <!-- Menu (oculto no mobile) -->
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#services" class="hover:text-blue-600 transition" data-key="nav_services">Services</a>
+                    <a href="#about" class="hover:text-blue-600 transition" data-key="nav_about">About</a>
+                    <a href="#portfolio" class="hover:text-blue-600 transition" data-key="nav_portfolio">Portfolio</a>
+                </div>
+
+                <!-- Ícones Sociais (Usando Feather Icons) -->
+                <div class="flex space-x-4 text-gray-600">
+                    <a href="#" class="hover:text-blue-600 transition" aria-label="Facebook">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="#" class="hover:text-blue-600 transition" aria-label="Instagram">
+                        <i data-feather="instagram"></i>
+                    </a>
+                </div>
+
+                <!-- Seletor de Idioma -->
+                <div class="relative">
+                    <select id="language-selector" class="appearance-none bg-gray-100 rounded-lg py-1.5 pl-3 pr-8 text-sm cursor-pointer hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="en">English</option>
+                        <option value="pt">Português</option>
+                    </select>
+                    <!-- Ícone de seta (para o select) -->
+                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700">
+                        <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section (Vitrine) -->
+        <section class="hero-bg h-[60vh] md:h-[70vh] flex items-center justify-center text-white text-center">
+            <div class="bg-black/50 p-6 md:p-10 rounded-xl max-w-4xl mx-4">
+                <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight" data-key="hero_title">EXPERT CONSTRUCTION AND REMODELING SOLUTIONS</h1>
+                <p class="mt-4 text-lg md:text-xl font-light" data-key="hero_subtitle">Combining engineering expertise with skilled professionals for lasting value.</p>
+                <a href="#contact" class="mt-8 inline-block bg-blue-600 text-white font-semibold py-3 px-8 rounded-lg btn-primary" data-key="hero_cta">Get a Free Estimate</a>
+            </div>
+        </section>
+
+        <!-- Callout / Mission Statement -->
+        <section id="about" class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-4 text-center max-w-4xl">
+                <h2 class="text-xl md:text-3xl font-bold mb-10 tracking-widest uppercase text-blue-600" data-key="callout_header">Our Commitment</h2>
+                <p class="text-3xl md:text-5xl font-extrabold leading-tight text-gray-800">
+                    <span data-key="callout_1">BUILD IT</span> <span class="text-blue-600">•</span>
+                    <span data-key="callout_2">GROW IT</span> <span class="text-blue-600">•</span>
+                    <span data-key="callout_3">DREAM IT</span>
+                </p>
+                <div class="mt-12 space-y-8 text-left">
+                    <article>
+                        <p class="text-lg text-gray-600 text-center" data-key="mission_text">...</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services/Scope Section -->
+        <section id="services" class="py-16 md:py-24">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-extrabold text-center mb-12" data-key="scope_title">Our Scope of Work</h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-10 text-gray-600" data-key="scope_description">HawkPro specializes in transforming spaces through tailored solutions. We combine engineering expertise with a trusted network of skilled professionals to deliver efficient, high-quality results across every project size and complexity.</p>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Item 1 -->
+                    <div class="p-6 bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <h4 class="text-xl font-semibold mb-2 text-blue-600" data-key="service_1_title">Exterior Remodeling</h4>
+                        <p class="text-gray-600 text-sm" data-key="service_1_text">Roofing, Siding, Windows, Doors, and Decks.</p>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="p-6 bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <h4 class="text-xl font-semibold mb-2 text-blue-600" data-key="service_2_title">Interior Remodeling</h4>
+                        <p class="text-gray-600 text-sm" data-key="service_2_text">Complete kitchen, bathroom, and basement renovations.</p>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="p-6 bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <h4 class="text-xl font-semibold mb-2 text-blue-600" data-key="service_3_title">Commercial Projects</h4>
+                        <p class="text-gray-600 text-sm" data-key="service_3_text">Tailored solutions for businesses and developers.</p>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="p-6 bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <h4 class="text-xl font-semibold mb-2 text-blue-600" data-key="service_4_title">Project Management</h4>
+                        <p class="text-gray-600 text-sm" data-key="service_4_text">From planning and design to final delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio / Gallery Section (Fotos e Vídeos) -->
+        <section id="portfolio" class="py-16 md:py-24 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-extrabold text-center mb-12" data-key="portfolio_title">Our Recent Work</h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-10 text-gray-600" data-key="portfolio_subtitle">Check out some of our latest projects and see the HawkPro difference.</p>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Placeholder 1: Project Photo -->
+                    <div class="rounded-xl overflow-hidden shadow-lg group">
+                        <img src="./images/remodel.webp" alt="Residential Remodel Project Photo" class="w-full h-48 object-cover transition duration-500 group-hover:scale-105">
+                        <div class="p-4 bg-white">
+                            <h3 class="font-semibold text-lg" data-key="project_1_title">Luxury Bathroom Renovation</h3>
+                            <p class="text-sm text-gray-500" data-key="project_1_location">Boston, MA</p>
+                        </div>
+                    </div>
+                    <!-- Placeholder 2: Video Project -->
+                    <div class="rounded-xl overflow-hidden shadow-lg group">
+                        <img src="./images/office.jpg" alt="Commercial Project Video Thumbnail" class="w-full h-48 object-cover transition duration-500 group-hover:scale-105">
+                        <div class="p-4 bg-white">
+                            <h3 class="font-semibold text-lg" data-key="project_2_title">Office Space Transformation</h3>
+                            <p class="text-sm text-gray-500" data-key="project_2_location">Framingham, MA</p>
+                        </div>
+                    </div>
+                    <!-- Placeholder 3: Before/After -->
+                    <div class="rounded-xl overflow-hidden shadow-lg group">
+                        <img src="./images/roof.jpg" alt="Roofing Before and After Photo" class="w-full h-48 object-cover transition duration-500 group-hover:scale-105">
+                        <div class="p-4 bg-white">
+                            <h3 class="font-semibold text-lg" data-key="project_3_title">Roofing & Siding Replacement</h3>
+                            <p class="text-sm text-gray-500" data-key="project_3_location">Newton, MA</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-12">
+                    <a href="#" class="inline-block border border-blue-600 text-blue-600 font-semibold py-3 px-8 rounded-lg hover:bg-blue-600 hover:text-white transition duration-300" data-key="portfolio_cta">View Full Gallery</a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section (Formulário) -->
+        <section id="contact" class="py-16 md:py-24">
+            <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-start">
+                <!-- Informações de Contato -->
+                <div>
+                    <h2 class="text-4xl font-extrabold mb-4" data-key="contact_title">Contact Us</h2>
+                    <p class="text-lg text-gray-600 mb-8" data-key="contact_subtitle">Interested in working together? Fill out the form or reach out directly to discuss your project.</p>
+
+                    <div class="space-y-6">
+                        <!-- Location (Usando Feather Icons) -->
+                        <div class="flex items-start">
+                            <i data-feather="map-pin" class="w-6 h-6 mr-3 text-blue-600 flex-shrink-0 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-lg" data-key="location_header">Location</h4>
+                                <p class="text-gray-600">Framingham, MA, 0000</p>
+                            </div>
+                        </div>
+                        <!-- Email (Usando Feather Icons) -->
+                        <div class="flex items-start">
+                            <i data-feather="mail" class="w-6 h-6 mr-3 text-blue-600 flex-shrink-0 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-lg" data-key="email_header">Email</h4>
+                                <p class="text-gray-600">office@adbuilders.com</p>
+                            </div>
+                        </div>
+                        <!-- Phone (Usando Feather Icons) -->
+                        <div class="flex items-start">
+                            <i data-feather="phone" class="w-6 h-6 mr-3 text-blue-600 flex-shrink-0 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-lg" data-key="phone_header">Phone</h4>
+                                <p class="text-gray-600">(000) 555-1234</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contato -->
+                <form id="contact-form" class="bg-gray-50 p-6 md:p-10 rounded-xl shadow-xl">
+                    <h3 class="text-2xl font-bold mb-6" data-key="form_header">Send Us a Message</h3>
+                    
+                    <div class="mb-4">
+                        <input type="text" id="firstName" placeholder="Name (required)" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" data-key="form_placeholder_first_name">
+                    </div>
+                    
+                    <div class="mb-4">
+                        <input type="tel" id="phone" placeholder="Phone" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" data-key="form_placeholder_phone">
+                    </div>
+
+                    <div class="mb-4">
+                        <input type="email" id="email" placeholder="Email (required)" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" data-key="form_placeholder_email">
+                    </div>
+
+                    <div class="mb-6">
+                        <textarea id="message" rows="4" placeholder="Message (required)" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 resize-none" data-key="form_placeholder_message"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-gray-900 text-white font-semibold py-3 px-6 rounded-lg btn-primary hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-300" data-key="form_submit_btn">SEND</button>
+                    
+                    <!-- Feedback Message Box (Substitui o alert()) -->
+                    <div id="form-message" class="mt-4 p-3 rounded-lg text-center hidden" role="alert"></div>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-sm text-gray-400 mb-4 md:mb-0" data-key="footer_copyright">© 2025 HawkPro Builders. All rights reserved.</p>
+            <div class="flex space-x-4 text-gray-400">
+                <a href="#" class="hover:text-white transition text-sm" data-key="footer_privacy">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition text-sm" data-key="footer_terms">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script do Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <script>
+        // Objeto de Conteúdo Bilingue (A Stack de Gabs!)
+        const content = {
+            en: {
+                // Navegação
+                nav_services: "Services",
+                nav_about: "About",
+                nav_portfolio: "Portfolio",
+
+                // Hero
+                hero_title: "EXPERT CONSTRUCTION AND REMODELING SOLUTIONS",
+                hero_subtitle: "Combining engineering expertise with skilled professionals for lasting value.",
+                hero_cta: "Get a Free Estimate",
+
+                // Callout/Mission
+                callout_header: "OUR COMMITMENT",
+                callout_1: "BUILD IT",
+                callout_2: "GROW IT",
+                callout_3: "DREAM IT",
+                callout_4: "BUILD IT",
+                mission_title: "Our Mission",
+                mission_text: "We deliver reliable, efficient, and high-quality construction solutions by connecting clients with the right team, materials, and strategy. We aim to simplify the renovation process and build long-term trust through honesty, craftsmanship, and consistent results.",
+                vision_title: "Our Vision",
+                vision_text: "Our vision is to become a trusted partner for homeowners, developers, and businesses — not just a contractor. We aim to grow HawkPro into a reference in residential and commercial remodeling across New England, expanding our network, capabilities, and impact while keeping quality and integrity at the center of everything we do.",
+
+                // Scope
+                scope_title: "Our Scope of Work",
+                scope_description: "We specialize in transforming spaces through customized solutions. We combine engineering expertise with a reliable network of qualified professionals to deliver efficient, high-quality results for projects of all sizes and complexities.",
+                service_1_title: "Exterior Remodeling",
+                service_1_text: "Roofing, Siding, Windows, Doors, and Decks.",
+                service_2_title: "Interior Remodeling",
+                service_2_text: "Complete kitchen, bathroom, and basement renovations.",
+                service_3_title: "Commercial Projects",
+                service_3_text: "Tailored solutions for businesses and developers.",
+                service_4_title: "Project Management",
+                service_4_text: "From planning and design to final delivery.",
+
+                // Portfolio
+                portfolio_title: "Our Recent Work",
+                portfolio_subtitle: "Check out some of our latest projects and see the HawkPro difference.",
+                project_1_title: "Luxury Bathroom Renovation",
+                project_1_location: "Boston, MA",
+                project_2_title: "Office Space Transformation",
+                project_2_location: "Framingham, MA",
+                project_3_title: "Roofing & Siding Replacement",
+                project_3_location: "Newton, MA",
+                portfolio_cta: "View Full Gallery",
+
+                // Contact
+                contact_title: "Contact Us",
+                contact_subtitle: "Interested in working together? Fill out the form or reach out directly to discuss your project.",
+                location_header: "Location",
+                email_header: "Email",
+                phone_header: "Phone",
+                form_header: "Send Us a Message",
+                form_placeholder_first_name: "Name (required)",
+                form_placeholder_last_name: "Last Name (required)",
+                form_placeholder_phone: "Phone",
+                form_placeholder_email: "Email (required)",
+                form_placeholder_message: "Message (required)",
+                form_submit_btn: "SEND",
+                form_success_message: "Thank you for your message! We'll be in touch shortly.",
+                form_error_message: "There was an error sending your message. Please try again.",
+
+                // Footer
+                footer_copyright: "© 2025 HawkPro Builders. All rights reserved.",
+                footer_privacy: "Privacy Policy",
+                footer_terms: "Terms of Service",
+            },
+            pt: {
+                // Navegação
+                nav_services: "Serviços",
+                nav_about: "Sobre",
+                nav_portfolio: "Portfólio",
+
+                // Hero
+                hero_title: "SOLUÇÕES ESPECIALIZADAS EM CONSTRUÇÃO E REFORMA",
+                hero_subtitle: "Combinando experiência em engenharia com profissionais qualificados para um valor duradouro.",
+                hero_cta: "Solicite um Orçamento Gratuito",
+
+                // Callout/Mission
+                callout_header: "NOSSO COMPROMISSO",
+                callout_1: "CONSTRUA",
+                callout_2: "CRIE",
+                callout_3: "SONHE",
+                callout_4: "REALIZE",
+                mission_title: "Nossa Missão",
+                mission_text: "Oferecemos soluções de construção confiáveis, eficientes e de alta qualidade, conectando os clientes à equipe, aos materiais e à estratégia certos. Nosso objetivo é simplificar o processo de reforma e construir confiança duradoura por meio de honestidade, profissionalismo e resultados consistentes.",
+                vision_title: "Nossa Visão",
+                vision_text: "Nossa visão é nos tornarmos um parceiro de confiança para proprietários, incorporadores e empresas — não apenas um empreiteiro. Buscamos fazer da HawkPro uma referência em reformas residenciais e comerciais em toda a Nova Inglaterra, expandindo nossa rede, capacidades e impacto, mantendo a qualidade e a integridade no centro de tudo o que fazemos.",
+
+                // Scope
+                scope_title: "Nosso Escopo de Trabalho",
+                scope_description: "Somos especialistas em transformar espaços por meio de soluções personalizadas. Combinamos expertise em engenharia com uma rede confiável de profissionais qualificados para entregar resultados eficientes e de alta qualidade para projetos de todos os portes e complexidades.",
+                service_1_title: "Reformas Externas",
+                service_1_text: "Telhados, Revestimentos, Janelas, Portas e Decks.",
+                service_2_title: "Reformas Internas",
+                service_2_text: "Reformas completas de cozinha, banheiro e porão.",
+                service_3_title: "Projetos Comerciais",
+                service_3_text: "Soluções sob medida para empresas e incorporadores.",
+                service_4_title: "Gestão de Projetos",
+                service_4_text: "Do planejamento e design até a entrega final.",
+
+                // Portfolio
+                portfolio_title: "Nossos Trabalhos Recentes",
+                portfolio_subtitle: "Confira alguns dos nossos projetos mais recentes e veja a diferença HawkPro.",
+                project_1_title: "Reforma de Banheiro de Luxo",
+                project_1_location: "Boston, MA",
+                project_2_title: "Transformação de Escritório",
+                project_2_location: "Framingham, MA",
+                project_3_title: "Troca de Telhado e Revestimento",
+                project_3_location: "Newton, MA",
+                portfolio_cta: "Ver Galeria Completa",
+
+                // Contact
+                contact_title: "Fale Conosco",
+                contact_subtitle: "Interessado em trabalhar conosco? Preencha o formulário ou entre em contato diretamente para discutir seu projeto.",
+                location_header: "Localização",
+                email_header: "E-mail",
+                phone_header: "Telefone",
+                form_header: "Envie-nos uma Mensagem",
+                form_placeholder_first_name: "Nome (obrigatório)",
+                form_placeholder_last_name: "Sobrenome (obrigatório)",
+                form_placeholder_phone: "Telefone",
+                form_placeholder_email: "E-mail (obrigatório)",
+                form_placeholder_message: "Mensagem (obrigatório)",
+                form_submit_btn: "ENVIAR",
+                form_success_message: "Obrigado pela sua mensagem! Entraremos em contato em breve.",
+                form_error_message: "Ocorreu um erro ao enviar sua mensagem. Por favor, tente novamente.",
+
+                // Footer
+                footer_copyright: "© 2025 HawkPro Builders. Todos os direitos reservados.",
+                footer_privacy: "Política de Privacidade",
+                footer_terms: "Termos de Serviço",
+            },
+        };
+
+        // Função principal para trocar a linguagem na UI (linguagem da comunidade!)
+        function setLanguage(lang) {
+            const elements = document.querySelectorAll('[data-key]');
+            if (!content[lang]) {
+                console.error("Language data not found for:", lang);
+                return;
+            }
+
+            elements.forEach(element => {
+                const key = element.getAttribute('data-key');
+                const text = content[lang][key];
+                
+                if (text) {
+                    if (element.tagName === 'INPUT' && element.hasAttribute('placeholder')) {
+                        // Trata placeholders de input
+                        element.setAttribute('placeholder', text);
+                    } else if (element.tagName === 'BUTTON' && element.type === 'submit') {
+                        // Trata texto de botão de submit
+                        element.textContent = text;
+                    } else if (element.tagName === 'TEXTAREA' && element.hasAttribute('placeholder')) {
+                         // Trata placeholders de textarea
+                        element.setAttribute('placeholder', text);
+                    } else {
+                        // Trata textos normais
+                        element.textContent = text;
+                    }
+                }
+            });
+
+            // Atualiza o atributo lang do HTML para acessibilidade
+            document.documentElement.lang = lang;
+        }
+
+        // Listener para o seletor de idioma
+        document.addEventListener('DOMContentLoaded', () => {
+            const langSelector = document.getElementById('language-selector');
+
+            // 1. Define o idioma padrão (inglês, como você pediu)
+            const defaultLang = 'en';
+            langSelector.value = defaultLang;
+            setLanguage(defaultLang);
+            
+            // 2. Adiciona o evento de mudança
+            langSelector.addEventListener('change', (event) => {
+                setLanguage(event.target.value);
+            });
+
+            // 3. Listener do Formulário de Contato (Simulação de envio)
+            const contactForm = document.getElementById('contact-form');
+            const formMessage = document.getElementById('form-message');
+
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Pega os dados do formulário
+                const formData = {
+                    firstName: document.getElementById('firstName').value,
+                    lastName: document.getElementById('lastName').value,
+                    phone: document.getElementById('phone').value,
+                    email: document.getElementById('email').value,
+                    message: document.getElementById('message').value
+                };
+
+                // No mundo real, aqui faríamos um fetch() para um endpoint (como Firebase Functions ou um serviço de e-mail).
+                // Por enquanto, apenas logamos e mostramos a mensagem de sucesso!
+                console.log("Formulário de Contato enviado:", formData);
+                
+                // Simula o sucesso
+                contactForm.reset();
+                
+                const currentLang = document.documentElement.lang;
+                const successMsg = content[currentLang].form_success_message;
+
+                formMessage.textContent = successMsg;
+                formMessage.className = 'mt-4 p-3 rounded-lg text-center bg-green-100 text-green-700'; // Estilo de sucesso
+                formMessage.style.display = 'block';
+
+                // Oculta a mensagem após 5 segundos
+                setTimeout(() => {
+                    formMessage.style.display = 'none';
+                }, 5000);
+            });
+            
+            // 4. Inicia o Feather Icons após o DOM carregar
+            if (typeof feather !== 'undefined') {
+                feather.replace();
+            }
+        });
+    </script>
+</body>
+</html>
